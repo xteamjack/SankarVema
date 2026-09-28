@@ -17,7 +17,7 @@ export default defineNuxtConfig({
   // which is where this project's pages, components and content already live.
   future: { compatibilityVersion: 4 },
 
-  devtools: { enabled: true },
+  devtools: { enabled: false },
 
   // CRM base URL for the ask/contact form. Baked at build time from
   // NUXT_PUBLIC_CRM_URL (set in the deploy workflow), e.g. https://digihire.ai/crm.
