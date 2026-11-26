@@ -28,6 +28,6 @@ Each owns a workflow, not a model. Each sits on data a general model cannot reac
 
 So which of these is sitting in your industry, waiting for someone who understands the domain to build it?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/ten-ai-startups-at-25
+Full version on my site: https://guildtrek.com/sankarvema/writing/ten-ai-startups-at-25
 
 #StartupIdeas #AI #Entrepreneurship #Bharat #BuildingInPublic

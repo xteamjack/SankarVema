@@ -4,8 +4,11 @@ const { data: items } = await useAsyncData('writing-index', () =>
 )
 
 // Only published essays are listed. Drafts (draft: true) stay hidden until they
-// are flipped to draft: false.
-const visible = computed(() => (items.value ?? []).filter((i: any) => !i.draft))
+// are flipped to draft: false. White papers (writing/papers/) have their own
+// list at /writing/papers, so they are left out here.
+const visible = computed(() =>
+  (items.value ?? []).filter((i: any) => !i.draft && !String(i.path ?? '').startsWith('/writing/papers/')),
+)
 
 // Unique tags with counts, most-used first, then alphabetical.
 const tags = computed(() => {

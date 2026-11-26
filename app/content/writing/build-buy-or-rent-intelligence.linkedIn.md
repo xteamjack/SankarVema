@@ -28,6 +28,6 @@ Build vs buy was always about where to own the compounding asset. Rent made it t
 
 So layer by layer: what are you building, what are you renting, and did you swap the two?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/build-buy-or-rent-intelligence
+Full version on my site: https://guildtrek.com/sankarvema/writing/build-buy-or-rent-intelligence
 
 #EnterpriseAI #AIStrategy #CXO #Architecture #DigitalTransformation

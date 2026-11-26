@@ -26,6 +26,6 @@ The model is a commodity input, and it is getting cheaper. The workflow around i
 
 So if your model became free tomorrow, would you still have a company?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/sell-the-workflow-not-the-model
+Full version on my site: https://guildtrek.com/sankarvema/writing/sell-the-workflow-not-the-model
 
 #Startups #AI #ProductStrategy #Entrepreneurship #Moat

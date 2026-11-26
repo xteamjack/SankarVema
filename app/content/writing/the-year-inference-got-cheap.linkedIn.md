@@ -24,6 +24,6 @@ The teams that win did not spend the least on tokens. They noticed the price mov
 
 So before your next roadmap: which of your assumptions were priced at last year's cost of thinking?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/the-year-inference-got-cheap
+Full version on my site: https://guildtrek.com/sankarvema/writing/the-year-inference-got-cheap
 
 #AI #AIStrategy #EnterpriseAI #Economics #DigitalTransformation

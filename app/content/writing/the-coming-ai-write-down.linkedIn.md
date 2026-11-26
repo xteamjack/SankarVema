@@ -18,6 +18,6 @@ The technology is not the risk. Getting drunk on it is.
 
 Think again.
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/the-coming-ai-write-down
+Full version on my site: https://guildtrek.com/sankarvema/writing/the-coming-ai-write-down
 
 #EnterpriseAI #AIStrategy #ROI #Boardroom #CXO

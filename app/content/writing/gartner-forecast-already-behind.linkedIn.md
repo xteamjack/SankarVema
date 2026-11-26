@@ -16,6 +16,6 @@ This is the first of three. Next: are we moving faster than we can absorb?
 
 So: if the technology is eighteen months ahead of the forecast, is your value capture eighteen months ahead too, or eighteen months behind?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/gartner-forecast-already-behind
+Full version on my site: https://guildtrek.com/sankarvema/writing/gartner-forecast-already-behind
 
 #EnterpriseAI #AIStrategy #CXO #Gartner #AgenticAI

@@ -20,6 +20,6 @@ So: what is your absorption rate, honestly? And are you funding capability far f
 
 This is the second of three. Tomorrow: the AI write-down.
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/gulping-more-than-we-can-digest
+Full version on my site: https://guildtrek.com/sankarvema/writing/gulping-more-than-we-can-digest
 
 #EnterpriseAI #AIAdoption #DigitalTransformation #CXO #ChangeManagement

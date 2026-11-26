@@ -26,6 +26,6 @@ The best AI business you can start this year is probably one you would be slight
 
 So which boring, expensive, manual job would you turn into a product?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/the-boring-startup-that-prints-money
+Full version on my site: https://guildtrek.com/sankarvema/writing/the-boring-startup-that-prints-money
 
 #Startups #AI #Entrepreneurship #Bootstrapping #ProductStrategy

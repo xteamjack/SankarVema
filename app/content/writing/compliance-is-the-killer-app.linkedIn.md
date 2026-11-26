@@ -29,6 +29,6 @@ The most boring department may be sitting on your best AI business case.
 
 So which compliance bottleneck is quietly your most expensive, and why is it not first in line?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/compliance-is-the-killer-app
+Full version on my site: https://guildtrek.com/sankarvema/writing/compliance-is-the-killer-app
 
 #EnterpriseAI #Compliance #RegTech #AIAdoption #RiskManagement

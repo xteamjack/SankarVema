@@ -29,6 +29,6 @@ The goal is not a human in every loop forever. It is moving the human from doing
 
 So for your top AI use case: what stage is it at, and what would earn it the next one?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/copilot-to-autopilot
+Full version on my site: https://guildtrek.com/sankarvema/writing/copilot-to-autopilot
 
 #AI #AgenticAI #EnterpriseAI #Automation #AIAdoption

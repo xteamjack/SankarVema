@@ -24,6 +24,6 @@ The best AI use case in your company is probably one nobody wants to present. Fu
 
 So which of your workflows is too boring to demo, and too expensive to ignore?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/use-case-embarrassed-by
+Full version on my site: https://guildtrek.com/sankarvema/writing/use-case-embarrassed-by
 
 #EnterpriseAI #AIAdoption #Automation #Operations #AIStrategy

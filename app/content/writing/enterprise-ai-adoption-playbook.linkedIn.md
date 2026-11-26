@@ -30,6 +30,6 @@ The programs that compound are boring on purpose. The exciting ones restart ever
 
 So before the next model debate: do you have the problem, the platform and the feedback loop, or just the model?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/enterprise-ai-adoption-playbook
+Full version on my site: https://guildtrek.com/sankarvema/writing/enterprise-ai-adoption-playbook
 
 #EnterpriseAI #AIStrategy #DigitalTransformation #AIAdoption #CIO

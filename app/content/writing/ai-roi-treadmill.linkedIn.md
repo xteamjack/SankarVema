@@ -26,6 +26,6 @@ The programs that survive the CFO conversation are not the ones that saved the m
 
 So before the question comes: what did your AI spend buy that your competitor cannot buy tomorrow?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/ai-roi-treadmill
+Full version on my site: https://guildtrek.com/sankarvema/writing/ai-roi-treadmill
 
 #EnterpriseAI #AIStrategy #CFO #DigitalTransformation #ROI

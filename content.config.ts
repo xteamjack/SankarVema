@@ -185,6 +185,10 @@ export default defineContentConfig({
         tags: z.array(z.string()).optional(),
         excerpt: z.string().optional(),
         status: z.string().optional(),
+        // Share image (path under public/, e.g. /share/ncm-og.png, 1200x627)
+        // and its alt text, used for the og:image / twitter:image tags.
+        image: z.string().optional(),
+        imageAlt: z.string().optional(),
         draft: z.boolean().optional(),
       }),
     }),

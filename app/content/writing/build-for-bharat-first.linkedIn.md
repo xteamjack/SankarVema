@@ -26,6 +26,6 @@ A developed Bharat by 2047 will not be built by importing solutions. It will be 
 
 So what is the Bharat problem you understand better than anyone in Silicon Valley ever will, and why not build that?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/build-for-bharat-first
+Full version on my site: https://guildtrek.com/sankarvema/writing/build-for-bharat-first
 
 #Bharat #AI #StartupIndia #ViksitBharat #Entrepreneurship

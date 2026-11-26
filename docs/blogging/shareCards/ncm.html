@@ -1,0 +1,233 @@
+<!doctype html>
+<!--
+  Share card source for "The Internet's Speed Limit Just Moved" and the
+  Next-Concept Modeling white paper. Two fixed-size layouts in one file:
+    ncm.html?size=feed  1080 x 1350  LinkedIn feed image  -> public/share/ncm-linkedin.png
+    ncm.html?size=og    1200 x 627   link preview         -> public/share/ncm-og.png
+  Render both with docs/blogging/shareCards/render.ps1. Colours and fonts are
+  the site's dark theme (app/assets/css/main.css).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NCM share card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=block">
+<style>
+  :root {
+    --bg: #0a0a0b;
+    --card: #111114;
+    --raise: #16161a;
+    --line: rgb(255 255 255 / 0.10);
+    --line-strong: rgb(255 255 255 / 0.18);
+    --fg: #ececed;
+    --muted: #a1a1aa;
+    --faint: #71717a;
+    --accent: #34e1ff;
+    --warm: #fbbf24;
+    --people: #3a3b44;
+    --display: 'Fraunces', Georgia, serif;
+    --sans: 'Inter', system-ui, sans-serif;
+    --mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: var(--bg); color: var(--fg); font-family: var(--sans); }
+  body { overflow: hidden; }
+  .card { display: none; position: relative; overflow: hidden; background: var(--bg); }
+  body[data-size="feed"] .feed { display: flex; }
+  body[data-size="og"] .og { display: flex; }
+  .glow {
+    position: absolute; inset: 0; pointer-events: none;
+    background:
+      radial-gradient(900px 520px at 100% 0%, rgb(52 225 255 / 0.14), transparent 70%),
+      radial-gradient(700px 480px at 0% 100%, rgb(251 191 36 / 0.08), transparent 70%);
+  }
+  .eyebrow { font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.14em; color: var(--accent); }
+  .chip { font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.12em; color: var(--bg); background: var(--accent); border-radius: 999px; }
+  .display { font-family: var(--display); font-weight: 600; letter-spacing: -0.02em; }
+  .warm { color: var(--warm); }
+  .accent { color: var(--accent); }
+  .bar { display: flex; overflow: hidden; border-radius: 999px; }
+  .bar .bots { width: 57.5%; background: var(--warm); }
+  .bar .people { flex: 1; background: var(--people); }
+  .panel { background: var(--card); border: 2px solid var(--line-strong); border-radius: 28px; display: flex; flex-direction: column; }
+  .panel.ncm { border-color: rgb(52 225 255 / 0.55); background: linear-gradient(180deg, rgb(52 225 255 / 0.08), var(--card)); }
+  .label { font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.1em; }
+  .words { display: flex; flex-wrap: wrap; }
+  .word { font-family: var(--mono); border: 2px solid var(--line-strong); color: var(--fg); }
+  .rows { display: flex; flex-direction: column; }
+  .row { display: flex; }
+  .row span { flex: 1; background: var(--accent); }
+  .stat .v { font-family: var(--display); font-weight: 600; letter-spacing: -0.02em; line-height: 1; }
+  .stat .l { color: var(--muted); }
+  .who { display: flex; align-items: center; }
+  .who img { border-radius: 999px; object-fit: cover; border: 3px solid var(--accent); }
+  .url { font-family: var(--mono); color: var(--accent); }
+
+  /* ---------- FEED 1080 x 1350 ---------- */
+  .feed { width: 1080px; height: 1350px; flex-direction: column; padding: 60px 72px 56px; }
+  .feed > * { flex-shrink: 0; }
+  .feed .top { display: flex; justify-content: space-between; align-items: center; }
+  .feed .eyebrow { font-size: 40px; letter-spacing: 0.1em; white-space: nowrap; }
+  .feed .chip { font-size: 30px; padding: 12px 24px; font-weight: 600; white-space: nowrap; }
+  .feed h1 { margin-top: 26px; font-size: 98px; line-height: 1.0; }
+  .feed .bar { margin-top: 34px; height: 66px; position: relative; }
+  .feed .bar .bots, .feed .bar .people { display: flex; align-items: center; font-family: var(--mono); font-size: 40px; }
+  .feed .bar .bots { padding-left: 26px; color: var(--bg); font-weight: 600; }
+  .feed .bar .people { justify-content: flex-end; padding-right: 26px; color: var(--muted); }
+  .feed .src { margin-top: 10px; text-align: right; font-family: var(--mono); font-size: 40px; color: var(--faint); }
+  .feed h2 { margin-top: 26px; font-size: 62px; line-height: 1.06; font-weight: 500; }
+  .feed .panels { margin-top: 32px; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .feed .panel { padding: 24px 30px; }
+  .feed .label { font-size: 40px; color: var(--muted); }
+  .feed .ncm .label { color: var(--accent); }
+  .feed .words { margin-top: 18px; gap: 10px; flex-wrap: nowrap; }
+  .feed .word { font-size: 40px; padding: 2px 12px; border-radius: 12px; }
+  .feed .rows { margin-top: 20px; gap: 8px; }
+  .feed .row { gap: 8px; }
+  .feed .row span { height: 16px; border-radius: 4px; }
+  .feed .cap { margin-top: 16px; font-size: 40px; color: var(--fg); white-space: nowrap; }
+  .feed .stats { margin-top: 30px; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 2px solid var(--line-strong); border-bottom: 2px solid var(--line-strong); }
+  .feed .stat { padding: 20px 0 18px; }
+  .feed .stat + .stat { padding-left: 26px; border-left: 2px solid var(--line-strong); }
+  .feed .stat .v { font-size: 72px; }
+  .feed .stat .l { margin-top: 8px; font-size: 40px; line-height: 1.1; }
+  .feed .foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; }
+  .feed .who img { width: 96px; height: 96px; }
+  .feed .who div { margin-left: 22px; white-space: nowrap; }
+  .feed .who .name { font-size: 44px; font-weight: 600; line-height: 1.1; }
+  .feed .who .role { font-size: 40px; color: var(--muted); line-height: 1.1; }
+  .feed .read { text-align: right; }
+  .feed .read .k { font-family: var(--mono); font-size: 40px; color: var(--warm); text-transform: uppercase; letter-spacing: 0.08em; line-height: 1.1; }
+  .feed .read .url { font-size: 40px; line-height: 1.1; }
+  /* ---------- OG 1200 x 627 ---------- */
+  .og { width: 1200px; height: 627px; padding: 52px 60px; gap: 48px; }
+  .og .left { flex: 1; display: flex; flex-direction: column; }
+  .og .eyebrow { font-size: 24px; }
+  .og h1 { margin-top: 22px; font-size: 72px; line-height: 1.0; }
+  .og .barlabels { margin-top: 26px; display: flex; justify-content: space-between; font-family: var(--mono); font-size: 24px; }
+  .og .barlabels .src { color: var(--faint); }
+  .og .bar { margin-top: 10px; height: 22px; }
+  .og h2 { margin-top: 28px; font-size: 40px; line-height: 1.1; font-weight: 500; }
+  .og .foot { margin-top: auto; display: flex; align-items: center; justify-content: space-between; }
+  .og .who img { width: 64px; height: 64px; }
+  .og .who div { margin-left: 16px; }
+  .og .who .name { font-size: 26px; font-weight: 600; }
+  .og .who .role { font-size: 22px; color: var(--muted); }
+  .og .chip { font-size: 20px; padding: 9px 18px; font-weight: 600; }
+  .og .right { width: 380px; display: flex; flex-direction: column; gap: 20px; }
+  .og .panel { padding: 22px 24px; flex: 1; }
+  .og .label { font-size: 22px; color: var(--muted); }
+  .og .ncm .label { color: var(--accent); }
+  .og .words { margin-top: 14px; gap: 7px; }
+  .og .word { font-size: 20px; padding: 4px 10px; border-radius: 8px; }
+  .og .rows { margin-top: 16px; gap: 8px; }
+  .og .row { gap: 5px; }
+  .og .row span { height: 18px; border-radius: 4px; }
+  .og .cap { margin-top: auto; font-size: 24px; }
+</style>
+</head>
+<body>
+  <!-- FEED -->
+  <section class="card feed">
+    <div class="glow"></div>
+    <div class="top">
+      <p class="eyebrow">Stanford research</p>
+      <span class="chip">White paper</span>
+    </div>
+
+    <h1 class="display"><span class="warm">57.5%</span> of the web<br>is now bots.</h1>
+
+    <div class="bar"><div class="bots">bots</div><div class="people">people</div></div>
+    <p class="src">Cloudflare, June 2026</p>
+
+    <h2 class="display">Next, AI may write<br><span class="accent">10 to 31× faster.</span></h2>
+
+    <div class="panels">
+      <div class="panel">
+        <p class="label">Today</p>
+        <div class="words">
+          <span class="word" style="opacity:1">one</span>
+          <span class="word" style="opacity:.78">word</span>
+          <span class="word" style="opacity:.58">at</span>
+          <span class="word" style="opacity:.36">a</span>
+        </div>
+        <p class="cap">1 word per pass</p>
+      </div>
+      <div class="panel ncm">
+        <p class="label">NCM</p>
+        <div class="rows">
+          <div class="row"><span></span><span></span></div>
+          <div class="row"><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="row"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+        <p class="cap">Plan, then detail</p>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><p class="v">86.1%</p><p class="l">Sudoku solved</p></div>
+      <div class="stat"><p class="v">4 to 5×</p><p class="l">less data</p></div>
+      <div class="stat"><p class="v warm">725M</p><p class="l">max tested</p></div>
+    </div>
+
+    <div class="foot">
+      <div class="who">
+        <img src="../../../public/profilePic.jpg" alt="">
+        <div><p class="name">Sankar Vema</p><p class="role">guildtrek.com/sankarvema</p></div>
+      </div>
+      <div class="read">
+        <p class="k">Full paper</p>
+        <p class="k">in post ↓</p>
+      </div>
+    </div>
+  </section>
+  <!-- OG -->
+  <section class="card og">
+    <div class="glow"></div>
+    <div class="left">
+      <p class="eyebrow">Stanford · Next-Concept Modeling</p>
+      <h1 class="display"><span class="warm">57.5%</span> of the web<br>is now bots.</h1>
+      <div class="barlabels"><span class="warm">bots 57.5%</span><span class="src">Cloudflare, June 2026</span></div>
+      <div class="bar"><div class="bots"></div><div class="people"></div></div>
+      <h2 class="display">Next, AI may write <span class="accent">10 to 31× faster.</span></h2>
+      <div class="foot">
+        <div class="who">
+          <img src="../../../public/profilePic.jpg" alt="">
+          <div><p class="name">Sankar Vema</p><p class="role">guildtrek.com/sankarvema</p></div>
+        </div>
+        <span class="chip">White paper</span>
+      </div>
+    </div>
+    <div class="right">
+      <div class="panel">
+        <p class="label">Today</p>
+        <div class="words">
+          <span class="word" style="opacity:1">one</span>
+          <span class="word" style="opacity:.8">word</span>
+          <span class="word" style="opacity:.6">at</span>
+          <span class="word" style="opacity:.44">a</span>
+          <span class="word" style="opacity:.3">time</span>
+          <span class="word" style="opacity:.18">then</span>
+        </div>
+        <p class="cap">1 word per pass</p>
+      </div>
+      <div class="panel ncm">
+        <p class="label">NCM</p>
+        <div class="rows">
+          <div class="row"><span></span><span></span></div>
+          <div class="row"><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="row"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+        <p class="cap">Outline first, then detail</p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const size = new URLSearchParams(location.search).get('size') === 'og' ? 'og' : 'feed'
+    document.body.dataset.size = size
+  </script>
+</body>
+</html>

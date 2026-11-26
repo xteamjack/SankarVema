@@ -24,6 +24,6 @@ Watch the launches if you enjoy them. But fund the plumbing. The next model is o
 
 So how many times has your team re-solved the same connection between a model and your own systems?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/the-boring-standard
+Full version on my site: https://guildtrek.com/sankarvema/writing/the-boring-standard
 
 #AI #EnterpriseAI #Architecture #Interoperability #AIStrategy

@@ -36,6 +36,6 @@ The enterprises pulling ahead aren't the ones with the most pilots. They're the 
 
 How many pilots does your org have in flight right now, and how many are carrying real load?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/pilot-purgatory
+Full version on my site: https://guildtrek.com/sankarvema/writing/pilot-purgatory
 
 #EnterpriseAI #AIStrategy #MLOps #DigitalTransformation #CTO

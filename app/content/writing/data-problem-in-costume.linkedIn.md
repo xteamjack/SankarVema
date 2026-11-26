@@ -28,6 +28,6 @@ The teams that ship are not the ones with the best models. They are the ones tha
 
 So before the next model debate: is this an AI problem, or a data problem wearing a costume?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/data-problem-in-costume
+Full version on my site: https://guildtrek.com/sankarvema/writing/data-problem-in-costume
 
 #EnterpriseAI #DataStrategy #AIStrategy #DigitalTransformation #CDO

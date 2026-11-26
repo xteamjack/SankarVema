@@ -14,6 +14,7 @@
 
 | Date | Post | Theme | Hook | Link |
 | :--- | :--- | :--- | :--- | :--- |
+|  | The Internet's Speed Limit Just Moved `the-internets-speed-limit-just-moved` (white paper `papers/next-concept-modeling`; post image `public/share/ncm-linkedin.png`, link preview `public/share/ncm-og.png`, source `docs/blogging/shareCards/ncm.html`) | AI dev | Bots passed people online; Stanford's NCM writes a passage in a few passes. What it means and what is unproven. |  |
 |  | Vibe Coding Is Not a Strategy `vibe-coding-is-not-a-strategy` | CXO | AI-accelerated dev without a frame is debt: standards, security, scale, maintainability. Needs an architect. |  |
 |  | Gartner's AI Forecast Is Already Behind `gartner-forecast-already-behind` | CXO | An 18-month-old radar as an AI roadmap. Reality already overtook it. (Alarm series 1 of 3) |  |
 |  | Are We Gulping More AI Than We Can Digest? `gulping-more-than-we-can-digest` | CXO | Absorption, not capability, is the bottleneck. (Alarm series 2 of 3) |  |

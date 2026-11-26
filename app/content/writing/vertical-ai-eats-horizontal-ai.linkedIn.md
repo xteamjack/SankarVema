@@ -26,6 +26,6 @@ Horizontal AI made intelligence a utility. Vertical AI is where you turn it into
 
 So: what does your industry know that a general model never will, and who is building on it, you or someone else?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/vertical-ai-eats-horizontal-ai
+Full version on my site: https://guildtrek.com/sankarvema/writing/vertical-ai-eats-horizontal-ai
 
 #AI #VerticalAI #ProductStrategy #EnterpriseAI #Moat

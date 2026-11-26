@@ -19,6 +19,16 @@ export default defineNuxtConfig({
 
   devtools: { enabled: false },
 
+  // Dev server binds the canonical apps.sankarvema port from the SANS Config
+  // Server (webServer.port = 5004, see infra/configServer/config/.../azure/{lab,
+  // prod}/apps/sankarvema.js), so guildtrek.lab/sankarvema (Caddy → :5004)
+  // reaches it in dev. Without this it defaulted to 3000. Override with PORT.
+  // Mirrors digihire/recruiter/app, which pins apps.recruiters' 3305 the same way.
+  devServer: {
+    host: process.env.SANS_BIND_HOST || '127.0.0.1',
+    port: Number(process.env.PORT || 5004),
+  },
+
   // CRM base URL for the ask/contact form. Baked at build time from
   // NUXT_PUBLIC_CRM_URL (set in the deploy workflow), e.g. https://digihire.ai/crm.
   // Empty in local dev unless the env var is set.
@@ -27,6 +37,10 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       crmUrl: process.env.NUXT_PUBLIC_CRM_URL || '',
+      // Canonical public address of the site. Share tags (og:image, og:url,
+      // canonical) must be absolute, and always point at the guildtrek copy,
+      // including on the GitHub Pages build. Override with NUXT_PUBLIC_SITE_URL.
+      siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://guildtrek.com/sankarvema',
     },
   },
 
@@ -128,6 +142,8 @@ export default defineNuxtConfig({
             '/advisory',
             '/work',
             '/writing',
+            '/writing/papers',
+            '/writing/latest.json',
             '/contact',
             '/intro',
             '/404.html',

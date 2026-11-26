@@ -30,6 +30,6 @@ Three proven workflows build the credibility, the platform, and the appetite for
 
 Strategy is choosing. So which three workflows would you bet the whole AI program on, and why not start there?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/find-the-three-workflows
+Full version on my site: https://guildtrek.com/sankarvema/writing/find-the-three-workflows
 
 #EnterpriseAI #AIStrategy #DigitalTransformation #Leadership #AIAdoption

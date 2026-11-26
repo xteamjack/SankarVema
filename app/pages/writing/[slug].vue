@@ -19,14 +19,7 @@ const dateLabel = computed(() => {
   return date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
 })
 
-useSeoMeta({
-  title: () => stripHtml(d.value?.title) || 'Writing',
-  description: () => stripHtml(d.value?.excerpt) || undefined,
-})
-
-function stripHtml(s?: string) {
-  return (s ?? '').replace(/&mdash;/g, ', ').replace(/<[^>]*>/g, '')
-}
+useShareMeta(d, 'Writing')
 </script>
 
 <template>

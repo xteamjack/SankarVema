@@ -20,6 +20,6 @@ Every one is about who captures the value in three years. Their goal is to be in
 
 So before your next AI contract: which of these five did the vendor not bring up, and why do you think that is?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/what-your-ai-vendor-wont-tell-you
+Full version on my site: https://guildtrek.com/sankarvema/writing/what-your-ai-vendor-wont-tell-you
 
 #EnterpriseAI #Procurement #CXO #VendorManagement #AIStrategy

@@ -20,6 +20,6 @@ Each kills a specific way AI money gets wasted: unnamed outcomes, rented advanta
 
 So before the next AI budget lands: which of these five can your program not yet answer?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/five-questions-before-the-ai-budget
+Full version on my site: https://guildtrek.com/sankarvema/writing/five-questions-before-the-ai-budget
 
 #EnterpriseAI #Boardroom #AIStrategy #Governance #CXO

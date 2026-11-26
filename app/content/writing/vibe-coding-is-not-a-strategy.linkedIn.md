@@ -27,6 +27,6 @@ The frame does not build itself. Someone has to set the standards and own the ar
 
 Your team is shipping faster than ever. Do you know what it is quietly skipping?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/vibe-coding-is-not-a-strategy
+Full version on my site: https://guildtrek.com/sankarvema/writing/vibe-coding-is-not-a-strategy
 
 #AI #SoftwareDevelopment #CXO #TechnicalDebt #Architecture

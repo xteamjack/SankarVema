@@ -26,6 +26,6 @@ Bigger is not a strategy. It is a default, and defaults are where money and trus
 
 So: how much of your workload is paying frontier prices for routine work?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/small-models-big-deployments
+Full version on my site: https://guildtrek.com/sankarvema/writing/small-models-big-deployments
 
 #AI #EnterpriseAI #MLOps #DataPrivacy #AIStrategy

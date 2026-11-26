@@ -32,6 +32,6 @@ You do not need to redraw the whole org chart. You need to add four boxes and co
 
 So: does your AI platform exist as a team, or is every function quietly rebuilding the same thing alone?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/the-ai-native-org-chart
+Full version on my site: https://guildtrek.com/sankarvema/writing/the-ai-native-org-chart
 
 #EnterpriseAI #OrgDesign #DigitalTransformation #CXO #Leadership

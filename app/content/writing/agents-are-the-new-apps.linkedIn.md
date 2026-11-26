@@ -22,6 +22,6 @@ The winners of the next decade will not have the most AI features. They will hav
 
 So, for your product and your org: which of your buttons should have been a goal?
 
-Full version on my site: https://xteamjack.github.io/SankarVema/writing/agents-are-the-new-apps
+Full version on my site: https://guildtrek.com/sankarvema/writing/agents-are-the-new-apps
 
 #AgenticAI #AI #ProductStrategy #EnterpriseAI #FutureOfWork
