@@ -29,6 +29,12 @@ export default defineNuxtConfig({
     port: Number(process.env.PORT || 5004),
   },
 
+  // Behind the Caddy dev gateway the Host header is guildtrek.lab/.qa, not
+  // localhost. Vite's dev server rejects foreign hosts by default ("This host
+  // is not allowed"), so allow them. Dev server only; has no effect on the
+  // built/SSR output the fleet runs. Mirrors digihire/recruiter/app.
+  vite: { server: { allowedHosts: true } },
+
   // CRM base URL for the ask/contact form. Baked at build time from
   // NUXT_PUBLIC_CRM_URL (set in the deploy workflow), e.g. https://digihire.ai/crm.
   // Empty in local dev unless the env var is set.

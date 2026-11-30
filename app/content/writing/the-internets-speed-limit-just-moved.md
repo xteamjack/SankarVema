@@ -6,7 +6,7 @@ tags: [ai, research, security]
 excerpt: "Bots already outnumber people on the web, and they still write one word at a time. A Stanford method writes a whole passage in a few passes. Here is what it means, in one picture."
 image: /share/ncm-og.png
 imageAlt: "57.5% of web requests now come from bots. Stanford's Next-Concept Modeling could let machines write 10 to 31 times faster."
-draft: true
+draft: false
 ---
 
 ::ncm-infographic

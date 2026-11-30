@@ -23,6 +23,10 @@ const tags = computed(() => {
 
 const selected = ref<string | null>(null)
 
+// Layout: 'abstract' (default) lists each essay with its abstract, one per row;
+// 'cards' is the compact two-column grid.
+const view = ref<'abstract' | 'cards'>('abstract')
+
 const filtered = computed(() => {
   if (!selected.value) return visible.value as any[]
   return (visible.value as any[]).filter((i) => (i.tags ?? []).includes(selected.value))
@@ -53,6 +57,21 @@ useSeoMeta({
           <span v-if="selected" class="text-sm text-[var(--color-fg-faint)]">tagged “{{ selected }}”</span>
         </div>
 
+        <!-- View switch -->
+        <div class="flex shrink-0 rounded-lg border border-[var(--color-hair)] p-0.5 text-xs" role="group" aria-label="Layout">
+          <button
+            v-for="v in (['abstract', 'cards'] as const)"
+            :key="v"
+            type="button"
+            class="rounded-md px-3 py-1.5 font-semibold capitalize transition-colors"
+            :class="view === v
+              ? 'bg-[color:color-mix(in_oklab,var(--color-accent)_16%,transparent)] text-[var(--color-accent)]'
+              : 'text-[var(--color-fg-muted)] hover:text-[var(--color-fg)]'"
+            :aria-pressed="view === v"
+            @click="view = v"
+          >{{ v === 'abstract' ? 'Abstracts' : 'Cards' }}</button>
+        </div>
+
         <!-- Tag filters (top) -->
         <div class="flex flex-wrap gap-2 sm:ml-auto sm:justify-end">
           <button
@@ -76,8 +95,13 @@ useSeoMeta({
         </div>
       </div>
 
+      <!-- Abstract list -->
+      <div v-if="filtered.length && view === 'abstract'" class="mx-auto max-w-3xl">
+        <PostAbstract v-for="item in filtered" :key="item.path" :item="item" />
+      </div>
+
       <!-- Grid -->
-      <div v-if="filtered.length" class="grid gap-6 md:grid-cols-2">
+      <div v-else-if="filtered.length" class="grid gap-6 md:grid-cols-2">
         <PostCard v-for="item in filtered" :key="item.path" :item="item" />
       </div>
       <p v-else-if="visible.length" class="text-[var(--color-fg-muted)]">No essays under this tag yet.</p>

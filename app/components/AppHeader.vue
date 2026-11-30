@@ -8,6 +8,7 @@ const links = [
   { label: 'Achievements', to: '/achievements' },
   { label: 'Contributions', to: '/contributions' },
   { label: 'Writing', to: '/writing' },
+  { label: 'White papers', to: '/writing/papers' },
   { label: 'Advisory', to: '/advisory' },
 ]
 

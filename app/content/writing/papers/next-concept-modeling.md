@@ -7,7 +7,7 @@ status: White paper
 excerpt: "Bots already send more traffic to the web than people do. A Stanford method called Next-Concept Modeling removes the main limit on how fast machines can write. This paper explains how it works, what it has and has not proven, and what leaders should do now."
 image: /share/ncm-og.png
 imageAlt: "57.5% of web requests now come from bots. Stanford's Next-Concept Modeling could let machines write 10 to 31 times faster."
-draft: true
+draft: false
 ---
 
 ::ncm-infographic

@@ -184,6 +184,9 @@ export default defineContentConfig({
         date: z.union([z.string(), z.date()]).optional(),
         tags: z.array(z.string()).optional(),
         excerpt: z.string().optional(),
+        // Optional hand-written abstract for the /writing abstract view. When
+        // absent, the view uses the post's opening paragraphs.
+        abstract: z.string().optional(),
         status: z.string().optional(),
         // Share image (path under public/, e.g. /share/ncm-og.png, 1200x627)
         // and its alt text, used for the og:image / twitter:image tags.
