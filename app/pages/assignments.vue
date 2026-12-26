@@ -56,7 +56,6 @@ useSeoMeta({
             </ul>
           </div>
         </div>
-        <p class="mt-6 text-sm text-[var(--color-fg-faint)]">More detail on individual engagements coming soon.</p>
       </section>
 
       <div class="mt-14 flex flex-wrap gap-3 border-t border-[var(--color-hair)] pt-10">

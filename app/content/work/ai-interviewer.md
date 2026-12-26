@@ -64,7 +64,3 @@ for an agent. But textbook hides three real problems:
 A screening agent that talks like a person and reports like a rubric. Recruiters
 compose the interview flow, the system runs it, and the evaluation lands
 structured and comparable across every candidate.
-
----
-
-**Related writing:** [Five patterns I keep reaching for when designing agentic systems](/writing/agentic-architecture-patterns)

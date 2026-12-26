@@ -10,7 +10,7 @@ status: building
 impact: AI layered onto the SAP core, not ripped out
 stack: [SAP, LLM, Conversational UX, Real-Time Analytics, Process Automation, Modernization]
 tags: [build, transform, sap, enterprise]
-hero: Modernization that layers AI onto the existing SAP core rather than replacing it: conversational interfaces, real-time analytics and autonomous offloading of routine process.
+hero: "Modernization that layers AI onto the existing SAP core rather than replacing it: conversational interfaces, real-time analytics and autonomous offloading of routine process."
 draft: false
 ---
 

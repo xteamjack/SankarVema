@@ -60,7 +60,3 @@ twin closes both gaps with one architecture.
 One architecture that lets executives rehearse a decision before they make it, and gives
 every individual contributor a mentor tuned to their actual role. The twin gets sharper
 as real outcomes flow back into it.
-
----
-
-**Related writing:** [Five patterns for agentic systems](/writing/agentic-architecture-patterns) and [The enterprise AI adoption playbook](/writing/enterprise-ai-adoption-playbook)

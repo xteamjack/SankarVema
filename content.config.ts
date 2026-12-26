@@ -1,9 +1,24 @@
+import { readdirSync, readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { defineContentConfig, defineCollection, z } from '@nuxt/content'
 
 // The content lives in `app/content` (alongside the rest of the Nuxt 4 srcDir),
 // so every collection reads from there explicitly.
 const cwd = fileURLToPath(new URL('./app/content', import.meta.url))
+
+// Writing that is not finished: front matter says `draft: true`, or `status:` is
+// outline or draft. These files are left out of the build completely, so they have
+// no page, list entry, feed item or copy in the site's data files. To publish one,
+// set `draft: false` and remove the status line.
+const writingDir = fileURLToPath(new URL('./app/content/writing', import.meta.url))
+const unfinishedWriting = readdirSync(writingDir, { recursive: true })
+  .map((f) => String(f).replaceAll('\\', '/'))
+  .filter((f) => f.endsWith('.md'))
+  .filter((f) => {
+    const frontMatter = readFileSync(`${writingDir}/${f}`, 'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? ''
+    return /^draft:\s*true\b/m.test(frontMatter) || /^status:\s*["']?(outline|draft)\b/im.test(frontMatter)
+  })
+  .map((f) => `writing/${f}`)
 
 const contact = z
   .object({
@@ -178,7 +193,7 @@ export default defineContentConfig({
     // each post but excluded here so they never become published pages.
     writing: defineCollection({
       type: 'page',
-      source: { include: 'writing/**', exclude: ['writing/*.linkedIn.md', 'writing/*.linkedin.md'], cwd },
+      source: { include: 'writing/**', exclude: ['writing/*.linkedIn.md', 'writing/*.linkedin.md', ...unfinishedWriting], cwd },
       schema: z.object({
         slug: z.string().optional(),
         date: z.union([z.string(), z.date()]).optional(),

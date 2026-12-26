@@ -3,8 +3,7 @@ const { data: items } = await useAsyncData('papers-index', () =>
   queryCollection('writing').where('path', 'LIKE', '/writing/papers/%').order('date', 'DESC').all(),
 )
 
-// Only published papers are listed. Drafts (draft: true) stay hidden until they
-// are flipped to draft: false; the paper page itself still opens by direct URL.
+// Unfinished papers are left out of the build (see content.config.ts).
 const visible = computed(() => (items.value ?? []).filter((i: any) => !i.draft))
 
 useSeoMeta({

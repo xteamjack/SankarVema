@@ -64,7 +64,3 @@ rank is explainable down to the contributing signals.
 Time-to-hire fell by more than 60 percent for pilot accounts, and every ranking
 stayed auditable, which is what turned it from a demo into a system a recruiting
 team would actually run.
-
----
-
-**Related writing:** [The enterprise AI adoption playbook nobody writes](/writing/enterprise-ai-adoption-playbook)
